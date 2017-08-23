@@ -7,6 +7,7 @@
 
 ****Git (exercícios – Lista 1)****
 1.	Qual o comando para obter a versão instalada do Git?
+
 R: git version 
 2.	Qual o efeito da execução de cada um dos comandos abaixo?
 a)	git config -l = Se executado fora de qualquer repositório listará todas as configurações globais. E ao estar dentro de algum repositório, listará as configurações do repositório específico. 
