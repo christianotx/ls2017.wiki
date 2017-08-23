@@ -5,5 +5,5 @@
 **Discente:  Christiano Teixeira de Matos [201108175]**
 
 
-                                       ****Git (exercícios – Lista 1)****
+                                       **Git (exercícios – Lista 1)**
 
