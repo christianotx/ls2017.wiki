@@ -6,18 +6,16 @@
 
 
 ****Git (exercícios – Lista 1)****
-1.	Qual o comando para obter a versão instalada do Git?
-
-R: git version 
+1.	Qual o comando para obter a versão instalada do Git? **R: git version **
 2.	Qual o efeito da execução de cada um dos comandos abaixo?
-a)	git config -l = Se executado fora de qualquer repositório listará todas as configurações globais. E ao estar dentro de algum repositório, listará as configurações do repositório específico. 
-b)	git mv a.txt b.txt =  Renomeia os arquivos, onde a.txt é o arquivo de origem e o b.txt é o arquivo destino. 
-c)	git reset –hard = Reinicia o índice e a árvore de trabalho. 
-d)	git log -27 = Lista os últimos 27 commits feitos no repositório. 
-e)	git help = Exibi informações de ajuda sobre o git.
-f)	git help reset = Exibi o browser com informações sobre o comando especifico, no caso o comando reset. 
-g)	git add –all = Atualize o índice não apenas onde a árvore de trabalho possui um arquivo correspondente, mas também onde o índice já possui uma entrada. 
-h)	git add -u = Atualize o índice exatamente onde já possui uma entrada correspondente a <pathpec>. 
+**a)	git config -l = Se executado fora de qualquer repositório listará todas as configurações globais. E ao estar dentro de algum repositório, listará as configurações do repositório específico. **
+**b)	git mv a.txt b.txt =  Renomeia os arquivos, onde a.txt é o arquivo de origem e o b.txt é o arquivo destino. **
+**c)	git reset –hard = Reinicia o índice e a árvore de trabalho. **
+**d)	git log -27 = Lista os últimos 27 commits feitos no repositório. **
+**e)	git help = Exibi informações de ajuda sobre o git.**
+**f)	git help reset = Exibi o browser com informações sobre o comando especifico, no caso o comando reset. **
+**g)	git add –all = Atualize o índice não apenas onde a árvore de trabalho possui um arquivo correspondente, mas também onde o índice já possui uma entrada. **
+**h)	git add -u = Atualize o índice exatamente onde já possui uma entrada correspondente a <pathpec>.** 
 3.	O fluxo “clássico” de interação com o Git é algo como “alterar um ou mais arquivos”, “acrescentar essas mudanças para serem contemplados no próximo commit” e, finalmente, executar um “commit”. Quais os comandos necessários para realizar os dois últimos “passos” desse fluxo?
 R: git status => git add <. / .nome_do_arquivo.extensão do arquivo / .extensão do arquivo> => git commit <-m “mensagem significativa sobre o commit”>.
 4.	Qual o comando deve ser executado para identificar o que foi alterado desde o último “commit”?
