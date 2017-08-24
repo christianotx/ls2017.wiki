@@ -1,5 +1,6 @@
 ### **Aula 3 - 23.08.2017**
 **Escreva a resposta na wiki de nome comandos:**
+
 1 . Exibir o conteúdo de um arquivo, via linha de comandos, com as linhas numeradas.
     R: cat <nome do arquivo> -n
 2 . Apresentar os nomes dos arquivos com a extensão .java, contidos em determinado diretório, em ordem decrescente do número de linhas.
