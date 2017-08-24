@@ -4,7 +4,7 @@
 
 **Discente: Christiano Teixeira de Matos [201108175]**
 
-### **Git (exercícios – Lista 1)**
+### **Git (exercícios – Lista 2)**
 
 **1. Siga atentamente os slides disponíveis AQUI. Experimente os comandos, ambiente-se com eles. Esclareça suas dúvidas com o professor. Faça uso de repositórios locais e, para boa parte dos comandos, terá que interagir com o GitHub (serviço sugerido na disciplina). Faça isto antes de prosseguir com os demais itens.**
 
