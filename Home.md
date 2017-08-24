@@ -1,1 +1,1 @@
-Bem vindo a disciplina de Leitura de Software wiki!
+Bem vindo Wiki da disciplina de Leitura de Software!
