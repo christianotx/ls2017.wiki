@@ -21,9 +21,9 @@ R: git version
 
 **d) git log -27 =** Lista os últimos 27 commits feitos no repositório. 
 
-**e) git help = **Exibi informações de ajuda sobre o git.
+**e) git help =** Exibi informações de ajuda sobre o git.
 
-**f) git help reset = **Exibi o browser com informações sobre o comando especifico, no caso o comando reset. 
+**f) git help reset =** Exibi o browser com informações sobre o comando especifico, no caso o comando reset. 
 
 **g) git add –all =** Atualize o índice não apenas onde a árvore de trabalho possui um arquivo correspondente, mas também onde o índice já possui uma entrada. 
 
@@ -126,12 +126,17 @@ R: git tag
 R: git tag -2 ‘v2.0*’
 
 **28. Qual o efeito do comando git tag -a 3.4-gold -m “minha versão ouro”?**
+
 **29. Após executado o comando acima, qual o efeito de git show 3.4-gold?**
+
 **30. O que o comando git push origin 3.4-gold teria como efeito?**
+
 **31. Após executar um commit, qual o efeito de git commit --amend?**
 
 R: esse comando pega sua área de seleção e a utiliza no commit.
 
-**32. Após executar git add x.txt, qual o efeito de git reset HEAD x.txt?**
+**32. Após executar git add x.txt, qual o efeito de git reset HEAD x.txt?** 
+
 **33. Após alterar o conteúdo de um arquivo committed em passo anterior, qual o efeito do comando git checkout -- a.txt?**
+
 **34. Qual a diferença entre os comandos git reset HEAD x.txt e git checkout -- a.txt?**
