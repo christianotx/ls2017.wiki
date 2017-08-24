@@ -6,7 +6,7 @@ R: O comando** history** nos permite visualizar os últimos comandos executados 
 
 **(ii) qual o utilitário empregado para exibir a documentação de determinado comando?**
 
-R: man <nome do comando>
+R: man "nome do comando"
 
 **(iii) qual a função do utilitário ou comando rsync?**
 
