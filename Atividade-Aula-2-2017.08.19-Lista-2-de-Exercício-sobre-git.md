@@ -1,3 +1,11 @@
+**Engenharia de Software – Leitura de Software**
+
+**Docente: Prof. Fábio Nogueira de Lucena**
+
+**Discente: Christiano Teixeira de Matos [201108175]**
+
+### **Git (exercícios – Lista 1)**
+
 **1. Siga atentamente os slides disponíveis AQUI. Experimente os comandos, ambiente-se com eles. Esclareça suas dúvidas com o professor. Faça uso de repositórios locais e, para boa parte dos comandos, terá que interagir com o GitHub (serviço sugerido na disciplina). Faça isto antes de prosseguir com os demais itens.**
 
 **2. Qual o comando para que as “marcas” ou tags sejam enviadas para o repositório remoto? (um simples git push não produz este efeito)**
