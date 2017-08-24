@@ -7,23 +7,23 @@
                            
 ### Git (exercícios – Lista 1)
 
-1. Qual o comando para obter a versão instalada do Git?
+**1. Qual o comando para obter a versão instalada do Git?**
 
 R: git version 
 
-2. Qual o efeito da execução de cada um dos comandos abaixo?
+**2. Qual o efeito da execução de cada um dos comandos abaixo?**
 
-a) git config -l = Se executado fora de qualquer repositório listará todas as configurações globais. E ao estar dentro de algum repositório, listará as configurações do repositório específico. 
+**a) git config -l =** Se executado fora de qualquer repositório listará todas as configurações globais. E ao estar dentro de algum repositório, listará as configurações do repositório específico. 
 
-b) git mv a.txt b.txt =  Renomeia os arquivos, onde a.txt é o arquivo de origem e o b.txt é o arquivo destino. 
+**b) git mv a.txt b.txt = ** Renomeia os arquivos, onde a.txt é o arquivo de origem e o b.txt é o arquivo destino. 
 
-c) git reset –hard = Reinicia o índice e a árvore de trabalho. 
+**c) git reset –hard =** Reinicia o índice e a árvore de trabalho. 
 
-d) git log -27 = Lista os últimos 27 commits feitos no repositório. 
+**d) git log -27 =** Lista os últimos 27 commits feitos no repositório. 
 
-e) git help = Exibi informações de ajuda sobre o git.
+**e) git help = **Exibi informações de ajuda sobre o git.
 
-f) git help reset = Exibi o browser com informações sobre o comando especifico, no caso o comando reset. 
+**f) git help reset = **Exibi o browser com informações sobre o comando especifico, no caso o comando reset. 
 
 g) git add –all = Atualize o índice não apenas onde a árvore de trabalho possui um arquivo correspondente, mas também onde o índice já possui uma entrada. 
 
