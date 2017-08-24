@@ -14,4 +14,5 @@
     R: ls | wc -l <nome do arquivo.extensão>
 
 4 . Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres main.
+
     R. grep -r "main" *.java
