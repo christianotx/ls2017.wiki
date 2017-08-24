@@ -108,8 +108,7 @@ R: É só adicionar o nome .class no arquivo gitignore.
 
 **23. jQuery é uma famosa biblioteca em JavaScript. Consulte detalhes em http://jquery.com. O repositório Git correspondente encontra-se disponível em https://github.com/jquery/jquery.git. Faça o clone deste repositório jqueryrepo.**
 
-**24. No repositório jqueryrepo, criado no passo anterior, qual o efeito do comando **
-**git shortlog -sne?**
+**24. No repositório jqueryrepo, criado no passo anterior, qual o efeito do comando git shortlog -sne?**
 
 R: Ele apresenta a lista dos contribuintes do repositório jqueryrepo. 
 
