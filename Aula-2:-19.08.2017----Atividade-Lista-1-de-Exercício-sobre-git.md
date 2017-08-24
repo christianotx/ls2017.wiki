@@ -25,7 +25,7 @@
 
      **f) git help reset =** Exibi o browser com informações sobre o comando especifico, no caso o comando reset. 
 
-     **g) git add –all =** Atualize o índice não apenas onde a árvore de trabalho possui um arquivo correspondente, mas também onde o índice já possui uma entrada. 
+    **g) git add –all =** Atualize o índice não apenas onde a árvore de trabalho possui um arquivo correspondente, mas também onde o índice já possui uma entrada. 
 
      **h) git add -u =** Atualize o índice exatamente onde já possui uma entrada correspondente a <pathpec>. 
 
