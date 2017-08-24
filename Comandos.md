@@ -1,5 +1,6 @@
 ### **Aula 3 - 23.08.2017**
-**Escreva a resposta na wiki de nome comandos:**
+
+### **Comandos**
 
 1 . Exibir o conteúdo de um arquivo, via linha de comandos, com as linhas numeradas.
 
