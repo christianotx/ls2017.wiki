@@ -48,3 +48,18 @@ XCTest  https://developer.apple.com/documentation/xctest
 
 **(iv) cite uma ferramenta para gerenciamento de pacotes (package manager) para cada uma das linguagens citadas acima, juntamente com o link correspondente.**  
 
+**Java**  
+
+**C#**  
+
+Nuget https://www.nuget.org/
+
+**Javascript**
+ 
+Npm https://www.npmjs.com/
+
+**Swift**  
+ 
+Homebrew https://brew.sh/index_pt-br.html
+
+
