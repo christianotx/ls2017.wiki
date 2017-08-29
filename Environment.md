@@ -23,6 +23,28 @@ Dreamweaver http://www.adobe.com/br/products/dreamweaver.html
 Xcode https://developer.apple.com/xcode/ide/  
 Swift Sandbox  https://swift.sandbox.bluemix.net/#/repl  
 
-(ii) cite ambientes integrados de desenvolvimento oferecidos como serviços na web (ou seja, são explorados por meio de um browser).     
-(iii) cite um framework, biblioteca ou ferramenta empregada para teste de unidade para cada uma das linguagens citadas acima, juntamente com o link para aquelas citadas.     
-(iv) cite uma ferramenta para gerenciamento de pacotes (package manager) para cada uma das linguagens citadas acima, juntamente com o link correspondente.
+**(ii) cite ambientes integrados de desenvolvimento oferecidos como serviços na web (ou seja, são explorados por meio de um browser).**   
+
+**(iii) cite um framework, biblioteca ou ferramenta empregada para teste de unidade para cada uma das linguagens citadas acima, juntamente com o link para aquelas citadas.**   
+
+**Java** 
+
+Junit  http://junit.org/junit4/  
+
+**C#**  
+
+Nunit http://nunit.org/  
+
+**JavaScript**   
+
+JSunit  http://www.jsunit.net/
+ 
+Unitjs http://unitjs.com/   
+
+**Swift**    
+
+XCTest  https://developer.apple.com/documentation/xctest
+
+
+**(iv) cite uma ferramenta para gerenciamento de pacotes (package manager) para cada uma das linguagens citadas acima, juntamente com o link correspondente.**  
+
