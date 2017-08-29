@@ -1,20 +1,25 @@
-**(i) quais os principais ambientes de desenvolvimento  para as linguagens Java, C#, JavaScript e Swift (pelo menos três ambientes para cada uma das linguagens). Acrescente um link para o portal do ambiente citado, ou seja, teremos cerca de 12 links.   ** 
-**Java**  
+**(i) quais os principais ambientes de desenvolvimento  para as linguagens Java, C#, JavaScript e Swift (pelo menos três ambientes para cada uma das linguagens). Acrescente um link para o portal do ambiente citado, ou seja, teremos cerca de 12 links.**    
+
+**Java**    
+
 Bluej  https://www.bluej.org/  
 JCreator  http://www.jcreator.com/   
 JDeveloper  http://www.oracle.com/technetwork/developer-tools/jdev/overview/index.html  
 
-**C#**
+**C#**   
+
 Visual Studio https://www.visualstudio.com/pt-br/?rr=https%3A%2F%2Fwww.google.com.br%2F  
 Asp.net https://www.asp.net  
 #Developer http://www.icsharpcode.net/opensource/sd/Default.aspx  
 
-**JavaScripts** 
+**JavaScripts**    
+
 Notepad++ https://notepad-plus-plus.org/download/v7.5.html  
 Eclipse https://eclipse.org/downloads/packages/eclipse-ide-javascript-web-developers/indigosr2  
 Dreamweaver http://www.adobe.com/br/products/dreamweaver.html   
 
-**Swift**
+**Swift**    
+
 Xcode https://developer.apple.com/xcode/ide/  
 Swift Sandbox  https://swift.sandbox.bluemix.net/#/repl  
 
