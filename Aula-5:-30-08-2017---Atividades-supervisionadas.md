@@ -1,0 +1,1 @@
+## Escreva um texto explicando porque você teria interesse, ou não, em conhecer boa parte dos produtos e serviços contidos na figura. 
