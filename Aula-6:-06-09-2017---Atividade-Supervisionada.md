@@ -26,7 +26,18 @@ Eclipse é um IDE para desenvolvimento Java, porém suporta várias outras lingu
 O Kotlin é uma linguagem estaticamente tipada, desenvolvida pela JetBrains, cuja sintaxe é mais expressiva e concisa do que a do Java. Com recursos como expressões lambda, sobrecarga de operadores, templates de strings e muito mais. Sua finalidade é escrever códigos mais limpos e de forma mais fácil e pode ser utilizado em desenvolvimento Android. 
 
 ### Docker
-Docker é um projeto de código aberto lançado em 2013 que permite a criação de contêineres que rodam softwares de recursos compartilhados, fornecendo uma camada adicional de abstração e automação de virtualização de sistema de nível operacional em Linux, Mac OS e Windows,[1]sendo assim uma solução de virtualização em nível de sistema operacional.
+Docker é um projeto de código aberto lançado em 2013 que permite a criação de contêineres que rodam softwares de recursos compartilhados, fornecendo uma camada adicional de abstração e automação de virtualização de sistema de nível operacional em Linux, Mac OS e Windows,[1]sendo assim uma solução de virtualização em nível de sistema operacional.  
+
+### Kubernetes
+Kubernetes é um sistema Open Source desenvolvido pelo Google para o gerenciamento de cluster de containeres tendo como finalidade auto-scaling de serviços e containeres, auto-monitoração de containeres, permite o deploy de containers e serviços, load balancer, orquestração de containers, e orquestração de volumes de armazenamento ‘storages’.   
+
+### VMware
+VMware é um software/máquina virtual que permite a instalação e utilização de um sistema operacional dentro de outro dando suporte real a software de outros sistemas operativos. Usando software de virtualização como o VMware é possível executar um ou mais sistemas operacionais simultaneamente num ambiente isolado, criando computadores completos (virtuais) a executar dentro de um computador físico que pode rodar um sistema operacional totalmente distinto. Do ponto de vista do utilizador e do software nem sequer se nota a diferença entre a máquina real e a virtual. É muito usado em centros de dados, pois permite criar redundância e segurança adicional sem recorrer a tantas máquinas físicas e distribuindo e aproveitando melhor os recursos das máquinas hospedeiras.   
+
+### Couchbase
+CouchDB é um banco de dados de código-aberto que foca na facilidade de uso e na filosofia de ser "um banco de dados que abrange a Web.Uma de suas características marcantes é a facilidade na replicação. CouchDB não armazena os dados e relacionamentos em tabelas. Cada banco de dados é uma coleção de documentos independentes, e cada documento mantém seus próprios dados e esquemas. Uma aplicação pode acessar vários bancos de dados, por exemplo, no smartphone do usuário e outro em um servidor. Os metadados do documento contém informações de revisão, possibilitando mesclar quaisquer diferenças que possam ter ocorrido enquanto os bancos de dados estavam desconectados.   
+
+
 
 
    
