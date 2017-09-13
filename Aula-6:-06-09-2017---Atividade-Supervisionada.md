@@ -41,7 +41,7 @@ CouchDB é um banco de dados de código-aberto que foca na facilidade de uso e n
 Gradle é um sistema de automação de compilação open source que se baseia nos conceitos de Apache Ant e Apache Maven e introduz uma linguagem de domínio específico (DSL) baseada em Groovy em vez do XML usado pelo Apache Maven para declarar a configuração do projeto. Gradle usa um grafo acíclico dirigido ("DAG") para determinar a ordem em que as tarefas possam ser executadas. Gradle foi projetado para multi-projetos que podem ter alto crescimento, e suporta compilações incrementais quando inteligentemente determina quais partes da árvore estão atualizadas, de modo que qualquer tarefa dependente dessas partes não precisa ser re-executada. 
 
 
-
-
    
 **(c) agora que já conhece provavelmente tecnologias antes “inexistentes”, escreva um parágrafo para responder a seguinte pergunta: Por que você usaria algumas das “novas” tecnologias?**  
+
+Usaria algumas dessas tecnologias com base na características de um projeto que eu venha trabalhar, pois cada tecnologia  pode contribuir muito no desenvolvimento de um projeto ou até mesmo solucionar alguns problemas que possam surgir no decorrer de um desenvolvimento de uma aplicação. 
