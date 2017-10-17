@@ -2,7 +2,7 @@
 
 ## Relatório
 
-[JArchitect Report.pdf](https://github.com/christianotx/ls2017/files/1392403/JArchitect.Report.pdf)
+<a href="https://github.com/christianotx/ls2017/files/1392403/JArchitect.Report.pdf">JArchitect Report.pdf</a>
 
 ### DashBoard
 ![dashboard](https://user-images.githubusercontent.com/11683371/31685580-378198c8-b362-11e7-8c67-78ba2ef0cf95.png) 
