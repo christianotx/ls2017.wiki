@@ -30,6 +30,9 @@ Em “Sampler” também podemos analisar o desempenho da aplicação em relaç�
 
 ### Visual GC
 
+Utilizando o Tools => Plugins do visualVM instalei a ferramenta Visual GC que mostra o consumos das etapas na estrutura da heap e também gráficos em tempo real.
+
+![visual gc](https://user-images.githubusercontent.com/11683371/31863236-c86d92cc-b729-11e7-8a9f-8ec14f381527.png)
 
 
 
