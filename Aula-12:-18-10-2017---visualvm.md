@@ -5,8 +5,29 @@
 
 ![overview](https://user-images.githubusercontent.com/11683371/31862944-80a57e5e-b725-11e7-99b3-7e177b57a75d.png)
 
+### Monitor
+Na aba “Monitor” temos os gráficos que são atualizados a cada segundo(o tempo pode ser configurado). Ainda a partir desta aba, podemos invocar um “Full Garbage Collection” através do botão “Perform GC” e também podemos fazer um “Heap Dump”, que gravará um snapshot em arquivo “.hprof” contendo várias informações do que havia na heap naquele momento. Útil quando você viu algo estranho e gostaria de manter o histórico daquela ocorrência para ser verificado. No gráfico da  “Heap”, que mostra o que a aplicação está consumindo e o tamanho reservado. Este gráfico em particular pode ser bastante útil quando estamos tentando ajustar os argumentos da JVM relacionados ao uso de memória.
 
-![cpu sampler](https://user-images.githubusercontent.com/11683371/31862948-8b18b6b2-b725-11e7-844f-1f0c2df10bfd.png)
-![memory sampler](https://user-images.githubusercontent.com/11683371/31862949-8b4a713e-b725-11e7-9226-ebe8148c7270.png)
+![monitor](https://user-images.githubusercontent.com/11683371/31862950-8b80f0ce-b725-11e7-81ab-ae2910a3d32d.png)
+
+### Treads
+
+Todas as threads podem ser visualizadas na aba “Threads”. Aqui você pode ver os estados das threads, e em “Details” ainda pode conferir o tempo em que determinada thread está executando.
 
 ![threads](https://user-images.githubusercontent.com/11683371/31862951-8bac958a-b725-11e7-8ce0-ae6c5358efee.png)
+
+### Profiler
+
+### Sampler
+
+Em “Sampler” também podemos analisar o desempenho da aplicação em relação ao uso da CPU e memória. No sampler funciona pegando vários thread dumps e analisando stack traces da execução. É mais rápido, porém menos preciso, uma vez que não exige alterações em runtime no seu bytecode (o que poderia ser um risco para a aplicação).
+
+![cpu sampler](https://user-images.githubusercontent.com/11683371/31862948-8b18b6b2-b725-11e7-844f-1f0c2df10bfd.png)
+
+![memory sampler](https://user-images.githubusercontent.com/11683371/31862949-8b4a713e-b725-11e7-9226-ebe8148c7270.png)
+
+### Visual GC
+
+
+
+
