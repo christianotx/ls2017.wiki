@@ -10,7 +10,7 @@ Na aba “Monitor” temos os gráficos que são atualizados a cada segundo(o te
 
 ![monitor](https://user-images.githubusercontent.com/11683371/31862950-8b80f0ce-b725-11e7-81ab-ae2910a3d32d.png)
 
-### Treads
+### Threads
 
 Todas as threads podem ser visualizadas na aba “Threads”. Aqui você pode ver os estados das threads, e em “Details” ainda pode conferir o tempo em que determinada thread está executando.
 
@@ -22,8 +22,10 @@ Todas as threads podem ser visualizadas na aba “Threads”. Aqui você pode ve
 
 Em “Sampler” também podemos analisar o desempenho da aplicação em relação ao uso da CPU e memória. No sampler funciona pegando vários thread dumps e analisando stack traces da execução. É mais rápido, porém menos preciso, uma vez que não exige alterações em runtime no seu bytecode (o que poderia ser um risco para a aplicação).
 
+### CPU
 ![cpu sampler](https://user-images.githubusercontent.com/11683371/31862948-8b18b6b2-b725-11e7-844f-1f0c2df10bfd.png)
 
+### Memory 
 ![memory sampler](https://user-images.githubusercontent.com/11683371/31862949-8b4a713e-b725-11e7-9226-ebe8148c7270.png)
 
 ### Visual GC
