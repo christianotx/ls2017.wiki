@@ -1,10 +1,10 @@
 ### Sonarcloud
 
-**Esse projeto cujo link foi fornecido possui quantas linhas de código? **
+**Esse projeto cujo link foi fornecido possui quantas linhas de código?**
 
 R: 65.729 mil linhas de códigos
 
-**Quantos “bugs” conhecidos? **
+**Quantos “bugs” conhecidos?**
 
 R: Não possui bugs.
 
