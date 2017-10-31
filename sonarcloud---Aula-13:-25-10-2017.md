@@ -1,4 +1,4 @@
-### Sonarcloud
+# Sonarcloud
 
 **Esse projeto cujo link foi fornecido possui quantas linhas de código?**
 
