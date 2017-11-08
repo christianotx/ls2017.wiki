@@ -3,7 +3,9 @@
 ## Técnicas 
 
 # Ensaio
+6. Registros de decisão de arquitetura leve
 9. Arquitectura sem servidor
+8. Prototipagem com InVision e Sketch
 
 # Avaliar
 11. Escaneamento de segurança do recipiente
