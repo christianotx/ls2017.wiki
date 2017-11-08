@@ -2,7 +2,7 @@
 
 **(i) qual a função do comando history;**
 
-     R: O comando**history** nos permite visualizar os últimos comandos executados no terminal. 
+     R: O comando **history** nos permite visualizar os últimos comandos executados no terminal. 
 
 **(ii) qual o utilitário empregado para exibir a documentação de determinado comando?**
 
