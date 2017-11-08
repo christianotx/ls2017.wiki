@@ -3,7 +3,7 @@
 
 ## Técnicas 
 
-# Experimente 
+### Experimente 
 9. Arquitectura sem servidor
 As arquiteturas sem servidor permitem que você crie e execute aplicativos e serviços sem ter que gerenciar a infraestrutura. Seu aplicativo ainda é executado nos servidores, mas todo o gerenciamento do servidor é feito pela AWS. Você não precisa mais provisionar, escalar e manter servidores para executar seus aplicativos, bancos de dados e sistemas de armazenamento.
 Link: https://aws.amazon.com/pt/lambda/serverless-architectures-learn-more/
@@ -18,9 +18,9 @@ Link: https://www.infoq.com/articles/differential-privacy-intro
 Para aplicativos web, o frontend está ficando cada vez maior e o backend está ficando menos importante. Nosso aplicativo da Web na Weld (ferramenta de criação web/aplicativo) é um código 90% de frontend, com um backend extremamente simples. Posso imaginar que a maioria dos novos aplicativos da web que estão sendo construídos hoje estão lidando com uma situação semelhante.
 Link: https://blog.wgbn.com.br/micro-frontends-20db1ba5fa1e
 
-### Plataformas
+## Plataformas
 
-## Adote
+### Adote
 24. HSTS
 HTTP Strict Transport Security (muitas vezes abreviado como HSTS) é um novo padrão de segurança SSL aprovado recentemente pelo IETF (Internet Engineering Task Force). Ele traz diversas melhorias para o SSL, entre elas, forçar a utilização do HTTPS, impedindo que sites sejam acessados usando o protocolo HTTP ou que parte do código de um site que está usando HTTPS seja executada em servidores usando o HTTP.
 Link: https://imasters.com.br/infra/seguranca/hsts-meu-https-nao-esta-seguro/?trace=1519021197&source=single
